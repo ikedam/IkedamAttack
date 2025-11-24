@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>真・最後の攻防</title>
+<story>
+前回が最終回というのは敵の巧妙な罠でした。
+再び村人がミニダムの店に押し掛けてきます。
+あと村役場の担当者が変わったので、材料がうまく落ちてきません。
+いわゆる運ゲーです。
+</story>
+<title type="child">ほんとのさいごのこーぼー</title>
+<story type="child">
+あれれ？むらびとたちが ぜんいん というのは まちがいでした。
+きのう こなかった ひとが きょう きた みたいです。
+しかも やくばの ひとも きている らしく
+きょうの ざいりょう ふらせるかかりのひとは ふだんの ひとでは ありません。
+ざいりょうが うまく おちて こない みたいです。
+これでは さすがの ミニダムも みんなに カレーを たべさせて あげれないかもしれません。
+ミニダム もっとがんばれ！
+</story>
+
+<title type="en">REAL Final Struggle</title>
+<story type="en">
+It was the enemy&apos;s very cunning trap that the previous stage was the last of the game.
+Again, the village people are marching to MINIDAM shop.
+And, the village official was moved, the materials are not falling from the sky well.
+It&apos;s what you call luck of the game.
+</story>
+
+<gameParameter>
+	<enemyLocator>
+		<class>ColRowEnemyLocator</class>
+		<cols>5</cols>
+		<rows>4</rows>
+	</enemyLocator>
+	<itemGenerator>
+		<class>RandomItemGenerator</class>
+		<occurWeight>80</occurWeight>
+		<cakeRatio>20</cakeRatio>
+	</itemGenerator>
+	<items>
+		<curry>10</curry>
+	</items>
+</gameParameter>
+</stage>

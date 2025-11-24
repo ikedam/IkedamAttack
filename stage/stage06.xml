@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>ケーキ！</title>
+<story>
+ミニダムは回覧板をみてびっくりしました。今日は、材料の他にケーキも降らせるよ！と書いてあります。
+福利厚生の一環として、これからは村人のデザートとして材料の他にケーキも降らせるらしいのです。
+ミニダムはもちろんケーキに目がありません。ケーキのことなら一時間は語れます。そんなミニダムですから、仕事中にケーキが降ってくると気が散ってしまうかもしれません。
+</story>
+
+<title type="child">ケーキ！</title>
+<story type="child">
+きのうは おにくやさんと やくばのひとと けんかを してしまいました。
+ミニダムは なかなおりのために カスタードも なまクリームも はいった ダブルシュークリームを つくりました。
+おにくやさんも やくばのひとも カスタードも おいしいし なまクリームも おいしいと いってくれました。
+
+あんしんしたミニダムが まわってきた かいらんばんを みていると
+なんと！きょうから ときどき ケーキも ふってくるように なるそうです！
+ミニダムは ケーキが だいすき！
+おおよろこびです！
+
+あれれ？でもね。ケーキを たべちゃうと ミニダムは むちゅうに なってしまうから
+なにも できなくなっちゃう。
+
+これは こまった。
+おしごとちゅうは なるべく ケーキを とらないように しなくちゃ。
+よだれを たらしながらも ミニダムは けつい しました。
+</story>
+
+<title type="en">Fancy Cake!</title>
+<story type="en">
+MINIDAM was surprised to see the local circular. &quot;Today, we&apos;ll let fancy cake fall from the sky in addition to the curry rice materials.&quot; It reads. It seems that the village office let fancy cake as a dessert to give fringe benefit to village people. MINIDAM is surely mad about fancy cake. MINIDAM can talk about cake at least for an hour. So, MINIDAM may lose concentration during work when fancy cake fall from the sky.
+</story>
+
+<gameParameter>
+	<enemyLocator>
+		<class>ColRowEnemyLocator</class>
+		<cols>3</cols>
+		<rows>2</rows>
+	</enemyLocator>
+	<itemGenerator>
+		<occurWeight>50</occurWeight>
+		<cakeRatio>2</cakeRatio>
+	</itemGenerator>
+	<items>
+		<curry>2</curry>
+	</items>
+	<weight>
+		<ikedam>15</ikedam>
+	</weight>
+</gameParameter>
+</stage>

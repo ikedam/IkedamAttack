@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>最後の攻防</title>
+<story>
+お店はまだまだ続きますが、ゲームはそろそろ終わりです。
+ということで、村人たち全員がやってくるそうです。
+ミニダムがんばれ！
+</story>
+<title type="child">さいごのこーぼー</title>
+<story type="child">
+ここまで よくクリアできたね！もうたつじんだね！
+むらびとたち ぜんいんが くるけど だいじょうぶだね！
+ミニダムがんばれ！
+</story>
+
+<title type="en">The Final Struggle</title>
+<story type="en">
+While the shop is still going on, the game came to near end.
+Therefore, all the village people shall come to the shop.
+Take care, MINIDAM!
+</story>
+
+<gameParameter>
+	<enemyLocator>
+		<class>ColRowEnemyLocator</class>
+		<cols>5</cols>
+		<rows>5</rows>
+	</enemyLocator>
+	<items>
+		<curry>10</curry>
+	</items>
+	<itemGenerator>
+		<occurWeight>50</occurWeight>
+		<cakeRatio>20</cakeRatio>
+	</itemGenerator>
+</gameParameter>
+</stage>

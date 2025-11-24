@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>仕込みをわすれた</title>
+<story>
+昨日は充実した夜でした。
+ずっとやっていたゲームでついに魔王の城まで到達し、まえからずっと欲しかった本をお昼に古本屋でみつけたので一気に読んで、新しく見つけたケーキ屋さんのケーキもなかなかの味でした。
+あと耳かきもしました。
+、、、と思ったら起きたらもう開店時間です。今日の分のしこみをしていない！
+ミニダムはハラを決めました。降ってくる材料でなんとかなるさ、と。
+</story>
+<title type="child">しこみを わすれた</title>
+<story type="child">
+きのう、みにだむは ずっとやっていた テレビゲームを ついに クリアーしました。
+あと、おひるに かってきた ほんが とても おもしろかったので、いちどに よんでしまいました。
+それから、あたらしく みつけた ケーキやさんで かってきた ケーキが すごく おいしかったのです。
+そういうわけで、きのうの よるは ついつい おそくまで おきていました。
+
+あさ おきたら たいへん！ もう おみせを ひらく じかんです。
+いつもは はやおきして イケダムたちの カレーを さきに つくっておくのに、きょうは ぜんぜん よういしてません！
+イケダムたちが すぐにでも カレーを たべにきてしまいます！
+
+おちてくる ざいりょうで いそいで カレーを つくって、イケダムたちに たべさせて あげてね！
+</story>
+<title type="en">Forgot the preparation</title>
+<story type="en">
+Last night was very successful. Finally MINIDAM arrived at the castle of devil king in the game in which MINIDAM concentrated these days. At a book stall in the afternoon, found and bought the book MINIDAM had been longed for. Went through the book in one breath.
+Also, the cake tasted with satisfaction bought at the newly found cake shop. In addition, cleaned the ear-holes.
+And, it&apos;s time to open the shop when MINIDAM woke up. No materials are prepared for today! MINIDAM made up mind to manage today using the materials fallen from the sky.
+</story>
+<gameParameter>
+	<enemyLocator>
+		<class>ColRowEnemyLocator</class>
+		<cols>3</cols>
+		<rows>2</rows>
+	</enemyLocator>
+	<itemGenerator>
+		<cakeRatio>20</cakeRatio>
+	</itemGenerator>
+</gameParameter>
+</stage>

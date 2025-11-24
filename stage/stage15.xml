@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title> イケダム一直線！</title>
+<story>
+今日は遠方にあるお坊ちゃん学校のイケダムたちがやってきました。
+礼儀正しいので、一列でやってくるのです。でも近いです。
+一番後ろのイケダムがやや不満顔です。
+</story>
+<title type="child">れいぎ ただしい イケダム</title>
+<story type="child">
+きょう やってくる イケダムたちは、とても れいぎ ただしい イケダム たちです。
+れいぎ ただしいので、 ミニダムの カレーを まってる あいだも きちんと あいだを あけずに いちれつに ならびます。
+だけど よくみると いちばん うしろに なっちゃった イケダムが ざんねんそうな かおを しています。
+</story>
+<title type="en">IKEDAMs the straight!</title>
+<story type="en">
+Today, boy IKEDAMs of a far away school for affluent family came over. Being polite, they came in a straight line. Though rather near, IKEDAM in the last of the line looks a bit bleak.
+</story>
+<gameParameter>
+	<enemyLocator>
+		<class>ColRowEnemyLocator</class>
+		<cols>1</cols>
+		<rows>6</rows>
+	</enemyLocator>
+	<itemGenerator>
+		<cakeRatio>20</cakeRatio>
+	</itemGenerator>
+	<items>
+		<curry>2</curry>
+	</items>
+</gameParameter>
+</stage>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>せっかちイケダム</title>
+<story>
+朝、ミニダムがお店を開けると、既にイケダムたちがいました。昨日から場所取りをしていたそうです。
+なんでも昨日、友達から、ミニダムのお店は限定先着四名でデザートにプリンがつく、と教えてもらったそうです。
+昨日は四月一日だよ、と教えてあげると、目に見えてしょんぼりしてます。でもカレーだけは食べて帰るそうです。
+</story>
+<title type="child">せっかちイケダム</title>
+<story type="child">
+まいにち さいしょに ミニダムのおみせに カレーを たべにきた 4にんの おきゃくに デザートに プリンを プレゼント！
+きのうの エイプリルフールで こんなデマが むらに ながれた みたいです。
+そのデマを しんじた イケダムたちが おみせが ひらく まえから ぎょうれつ しています。
+プリンは あげられないけど すばやく カレーを たべさせて あげなくちゃ！
+</story>
+
+<title type="en">Hasty IKEDAM</title>
+<story type="en">
+IKEDAMs were there when MINIDAM open the shop in the morning. They say they were sitting up since the day before. They say their friend told them MINIDAM shop offer pudding as a dessert and the offer was limited to the earliest four people. It was April 1 yesterday MINIDAM told them. They were apparently disappointed. But, they insisted on having curry rice only.
+</story>
+
+<gameParameter>
+	<enemyLocator>
+		<class>ColRowEnemyLocator</class>
+		<baseY>10</baseY>
+		<cols>4</cols>
+		<rows>1</rows>
+	</enemyLocator>
+	<itemGenerator>
+		<cakeRatio>20</cakeRatio>
+	</itemGenerator>
+	<items>
+		<curry>4</curry>
+	</items>
+</gameParameter>
+</stage>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>村のカレー屋さん</title>
+<story>
+ここはとある村のカレー屋さん。店長の名前はミニダムといいます。
+毎日、村の住人のイケダムたちがカレーを食べにやってきます。
+イケダムは普段は紳士的ですが、ことカレーとなると前が見えなくなるので、イケダムがお店に押し寄せる前にカレーを食べさせてあげることにしましょう。
+</story>
+
+<title type="child">ミニダムの カレーやさん</title>
+<story type="child">
+ここは ミニダムの カレーやさん です。
+イケダムは カレーが だーいすき。
+カレーやさんが できた ときいたので
+イケダムが たべに きました。
+イケダムに カレーを たべさせて あげてね！
+</story>
+<title type="en">MINIDAM&apos;s shop</title>
+<story type="en">
+This is a curry rice shop in some village. The shop manager is called MINIDAM. Everyday many IKEDAMs come in to eat curry rice. IKEDAMs are usually gentle, but curry rice makes them rushing. So, MINIDAM decided to serve curry rice before they came rushing to the shop.
+</story>
+<gameParameter>
+	<enemyLocator>
+		<class>ColRowEnemyLocator</class>
+		<cols>1</cols>
+		<rows>1</rows>
+	</enemyLocator>
+	<itemGenerator>
+		<class>NoItemGenerator</class>
+	</itemGenerator>
+	<items>
+		<curry>99</curry>
+	</items>
+	<weight>
+		<ikedam>30</ikedam>
+	</weight>
+</gameParameter>
+</stage>

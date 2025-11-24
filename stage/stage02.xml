@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>イケダム一家</title>
+<story>
+ミニダムのカレー屋さんの評判をききつけて、三丁目の角のイケダムさん一家がやってきました。
+イケダムさん一家は当然みんなイケダムです。
+カレーを食べたイケダムは満足して帰って行きますが、まだ食べれてないイケダムは愛しさと切なさと羨ましさでスピードアップするので、急いで食べさせてあげてください。
+</story>
+
+<title type="child">イケダムかぞく</title>
+<story type="child">
+ミニダムの カレーが おいしい　ということで
+こんどは かぞく みんなで たべに きました。
+カレーを たべることが できた イケダムは
+おうちに かえって いきます。
+まっていると どんどん おなかが すいてきます。
+まだですか？ まだですか？
+イケダムたちは うずうず してきます。
+そして だんだん はやあしに なって
+ミニダムに せまるのです。
+</story>
+
+<title type="en">IKEDAM family</title>
+<story type="en">
+Having heard the good reputation of MINIDAM shop, IKEDAM family living on the corner of the third block came into the shop. Each of IKEDAM family is naturally of the IKEDAMs. After eating curry rice, IKEDAMs leave the shop with satisfaction. Those IKEDAMs, having not yet eaten curry rice, will further rush because of the hunger, envy and wanting. So, let them eat in haste.
+</story>
+
+<gameParameter>
+	<enemyLocator>
+		<class>ColRowEnemyLocator</class>
+		<cols>2</cols>
+		<rows>2</rows>
+	</enemyLocator>
+	<itemGenerator>
+		<class>NoItemGenerator</class>
+	</itemGenerator>
+	<items>
+		<curry>99</curry>
+	</items>
+	<weight>
+		<ikedam>15</ikedam>
+	</weight>
+</gameParameter>
+</stage>

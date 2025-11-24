@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>コンロはどこだ！</title>
+<story>
+コンロの火がつきません。
+シューシューとガスが出る音はするのに、どうやら火花が出ないようです。
+おしいれの奥底からコンロの説明書を引っ張り出して調べてみると、電池を替えてください、と書いてあります。
+コンロが電池で動いているなんて、びっくりです。
+しかも単一電池がいるようです。単一電池なんて、ここ十年くらいみてません。つねづね単一電池ってなにに使うんだろうと思ってましたが、こういうところで使われているんですね。
+なんにせよ、単一電池なんて買い置きがありません。近所のコンビニにいっても、単三電池やボタン電池しか売ってません。
+仕方ないのでひとり鍋パーティをするときにいつも使っている携帯コンロを使うことにします。幸い、ホームセンターに行くたびに間違えてカセットボンベを買ってきてしまうので、ガスは十分にあります。
+火力が弱いのが悩みどころですが、じっくり時間をかければ弱い火でもおいしいカレーが作れるものです。
+</story>
+<title type="child">コンロはどこだ！</title>
+<story type="child">
+ミニダムキッチンの コンロの ひが つきません。
+こまった。こまった。
+しかたがないので けいたいコンロを つかって きょうは くっきんぐ！
+ちょっと かりょくが よわいので カレーが いつもより ゆっくりしか つくれないけど がんばれ！
+</story>
+
+<title type="en">Where is stove?</title>
+<story type="en">
+You can&apos;t fire the stove. It looks no spark come out though the gas sounds coming out. MINIDAM looked up the operating manual of the stove discovered in the deep closet, and found it says &quot;replace battery.&quot;  We were surprised to see a stove is operated by a battery. Furthermore, the battery must be size A. Size A battery are seldom seen for these ten years. I have usually wondered for what purpose size A battery is used. I&apos;ve got it. Anyway, we don&apos;t have stock of size A battery. Only size AAA or button battery are being sold at the C-Store near-by. We have to use a portable stove which is usually used one-man pod party. Lucky enough, gas stock is ample because we buy cassette gas cylinders by mistake. Although the fire power output is a bit small, you can cook curry soup taking good time by using the weak fire power.
+</story>
+
+<gameParameter>
+	<enemyLocator>
+		<class>ColRowEnemyLocator</class>
+		<cols>3</cols>
+		<rows>2</rows>
+	</enemyLocator>
+	<itemGenerator>
+		<cakeRatio>20</cakeRatio>
+	</itemGenerator>
+	<items>
+		<convertTime>7</convertTime>
+	</items>
+</gameParameter>
+</stage>

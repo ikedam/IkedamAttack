@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>ハッスルミニダム！</title>
+<story>
+よくお店にカレーを食べにくるドラッグストアのイケダムさんが、試供品だといって琥珀色した健康ドリンクをおいていきました。
+ミニダムは朝ごはんのときにそのドリンクを飲んでみました。するとやがて心うきうきとっても不思議このムードになって、妙に元気になってきました。どうやらなにかコーヒー的なルンバが入っていたようです。
+そういうわけでミニダムはいま、とにかくカレーをつくって、むやみにイケダムたちにカレーを食べさせたい気分なのです。
+</story>
+<title type="child">ハッスルミニダム</title>
+<story type="child">
+くすりやさん を やっている イケダムさんは、よく ミニダムの カレーを たべに   やってきます。
+いつも おいしい カレーを たべさせてくれる おれいだよ といって、きのう イケダムさんが えいようドリンクを おいていって くれました。
+
+きょうの あさ、さっそく ミニダムは もらった えいようドリンクを のんでみました。
+すると どうでしょう。ミニダムの なかから ふしぎな ちからが わいてきました。いまなら いくらでも カレーが つくれそうです。
+イケダムたちに いつもより もっと カレーを たべさせたくなった ミニダムは、きょうは イケダムたちに はんがくで カレーを たべさせてあげる ことにしました。
+はんがくの うわさを きいた イケダムたちが いっぱい やってきましたよ！
+</story>
+
+<title type="en">Hustle MINIDAM</title>
+<story type="en">
+Mr. IKEDAM, who often come to the shop and have curry rice, left an amber, supplementary fluid in a bottle as sample offer. MINIDAM had it at the breakfast. Then, some feel of power came from inside and became breezy at heart. Somehow, so-called coffee rumba effect was in the bottle.
+So, MINIDAM now feel like making curry rice and let IKEDAMs to eat wildly.
+</story>
+
+<gameParameter>
+	<enemyLocator>
+		<class>ColRowEnemyLocator</class>
+		<cols>5</cols>
+		<rows>3</rows>
+	</enemyLocator>
+	<itemGenerator>
+		<occurWeight>80</occurWeight>
+		<cakeRatio>20</cakeRatio>
+	</itemGenerator>
+	<weight>
+		<minidam>2</minidam>
+	</weight>
+</gameParameter>
+</stage>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>忍者イケダム</title>
+<story>
+村の西には忍者イケダムの集落があります。忍者イケダムたちは心を鍛えるために、カレーを食べるべからず、という掟を守らなくてはなりません。
+でも毎日ただよってくるカレーの匂いに、ついに若い忍者イケダム衆が我慢できなくなり、命をかけてお忍びでカレーを食べにくるそうです。
+だからよろしくね、と昨日カレーを食べ尽くしにきた忍者イケダムの長老が言ってました。
+</story>
+<title type="child">にんじゃイケダム</title>
+<story type="child">
+きょうは むらの にしに すむ にんじゃイケダムたちが くるそうです。
+ほんとうは カレーが だいすきなのに しゅぎょうの ために カレーを がまん している にんじゃたちです。
+カレーやさんに いこうと していることが ばれないように
+すがたを かくしながら くるそうです。
+よーく みて カレーをあげてね！
+</story>
+
+<title type="en">Ninja IKEDAM</title>
+<story type="en">
+In the west of the village, there is a Ninja IKEDAM camp.
+Ninja IKEDAM must observe the rule which doesn&apos;t allow to eat curry rice in order to keep a strong heart.
+However, a curry smell came drifting. Young Ninja IKEDAMs can&apos;t stop secretly coming over to eat curry rice at their cost of lives. Thus, elder Ninja IKEDAM who came to eat out curry rice asked a good care be taken.
+</story>
+
+<gameParameter>
+	<enemyLocator>
+		<class>ColRowEnemyLocator</class>
+		<cols>4</cols>
+		<rows>2</rows>
+		<showSpan>5</showSpan>
+		<hideSpan>2</hideSpan>
+	</enemyLocator>
+	<itemGenerator>
+		<cakeRatio>20</cakeRatio>
+	</itemGenerator>
+</gameParameter>
+</stage>

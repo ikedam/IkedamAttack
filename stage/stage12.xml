@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>大食漢イケダム</title>
+<story>
+村には伝説があります。
+かつて、イケダムのなかでも、とびきりカレーが好きなイケダムがいました。そのイケダムはカレーを食べすぎるあまり、普通のイケダムの二倍カレーを食べるようになったといわれます。
+そして村の一割くらいのイケダムはそんなかんじなのです。
+というわけで、今日はそんな大食いのイケダムたちが来店したのでした。
+</story>
+<title type="child">おおぐいイケダム</title>
+<story type="child">
+イケダムたちは みんな カレーが だいすきです。
+
+「ぼくは カレーが すきなんだ。」
+イケダムが いうと、ほかのイケダムが いいました。
+「いいや、ぼくのほうが もっとカレーが すきだよ。」
+そんなふうに、イケダムたちが けんかを はじめました。
+「ぼくは ほかのイケダムよりも カレーが すきだから、カレーをふたりぶん たべれるよ！」
+
+そういって イケダムたちは ミニダムの おみせに やってきました。
+きょうの イケダムたちは みんな ふたつ カレーを たべるまで、かえらないそうです。
+</story>
+
+<title type="en">Glutton IKEDAM</title>
+<story type="en">
+There is an old legend in the village. Among IKEDAMs formerly, one IKEDAM was quite fond of curry rice. That IKEDAM loved too much to eat curry rice and grew to eat double size of normal dish which normal IKEDAM ate, they say. And, about one out of ten IKEDAMs in the village is somewhat of That IKEDAM. In this way, a lot of That IKEDAM came to the shop today.
+</story>
+
+<gameParameter>
+	<enemyLocator>
+		<class>ColRowEnemyLocator</class>
+		<cols>3</cols>
+		<rows>2</rows>
+		<hits>2</hits>
+	</enemyLocator>
+	<itemGenerator>
+		<cakeRatio>20</cakeRatio>
+	</itemGenerator>
+	<items>
+		<curry>5</curry>
+	</items>
+</gameParameter>
+</stage>

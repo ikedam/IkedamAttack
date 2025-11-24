@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>肉肉イケダム！</title>
+<story>
+「ふぉっふぉっふぉっ」
+あっ、あなたはカレーの神様！
+「ミニダムよ、毎日おいしいカレーをたくさんつくって、感心じゃの。そんなお前にカレーの極意を教えてしんぜよう。今日は太陰暦とかで29日っぽい感じだから、いつもの二倍お肉を入れるようにするといいだむー」ぽわんぽわんぽわん
+ミニダムは寝起きの目をこすりながら、最後ちょっと地がでていたカレーの神様のいいつけを守りながらカレーを作るのでした。
+</story>
+<title type="child">にくにくイケダム</title>
+<story type="child">
+あるひ、ミニダムの まえに カレーの かみさまが やってきました。
+「ミニダムよ、まいにち おいしいカレーを たくさんつくって、かんしんじゃの。
+きょうは にくが たべたいきぶん だから
+いつもの にばい おにくを いれるように すると いいだむー」
+ぽわんぽわんぽわん。
+なんだか すごく みたことが あったひと でしたが
+リクエストされた ので きょうは にく にばい カレーのひ。
+</story>
+<title type="en">Meat, meat IKEDAMs</title>
+<story type="en">
+&quot;Ho! Ho! Ho!&quot; Oh! You are the God of Curry Rice.
+&quot;Alas, MINIDAM, you are of praise to make a lot of curry rice every day. I will tell you magic of curry rice making. According to the lunar calendar, today seems to be the 29th. You had better put much meat as double than usual...&quot; Poosh, Poosh, Poosh.
+MINIDAM, scrubbing the eye out of sleep, make curry rice obeying to what the God said in a curious manner.
+</story>
+<gameParameter>
+	<enemyLocator>
+		<class>ColRowEnemyLocator</class>
+		<cols>3</cols>
+		<rows>2</rows>
+	</enemyLocator>
+	<itemGenerator>
+		<beafScale>2</beafScale>
+		<cakeRatio>20</cakeRatio>
+	</itemGenerator>
+	<items>
+		<curry>2</curry>
+		<onion>2</onion>
+		<carrot>2</carrot>
+		<potato>2</potato>
+		<reqBeaf>2</reqBeaf>
+	</items>
+</gameParameter>
+</stage>

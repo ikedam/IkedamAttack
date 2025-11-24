@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>イケダムもんめ</title>
+<story>
+ミニダムが外をみていると、手をつないだイケダムたちがやってきました。
+あら微笑ましい、と思っていると、それぞれのイケダムたちは他のイケダムとも手をつないでいて、そのイケダムたちはさらにほかの、、、と横一列にながーく並んでやってくるではないですか！
+そういえば聞いたことがあります。かつてバブル経済が弾けたときに、村の衰退を嘆いた若者たちが、村の名前を残そうとはないちもんめでギネスブックに乗ることを目指したそうです。それがいまも続いていたのです、、、
+そしてカレー屋を見つけたイケダムたちは、あわててマイスプーンを取り出すために手をはなすのでした。ギネスブックの道は遠いようです。
+</story>
+<title type="child">イケダムもんめ</title>
+<story type="child">
+ミニダムが そとを みていると イケダムたちが みんなで てを つないで こっちに やってきます。
+イケダムたちが うたを うたっているのが きこえます。
+♪かーって うれしい はないち もんめ
+
+なかよく はないちもんめ を やっているようです。とても たのしそうですね。
+
+そうやって ちかづいて くるうちに、イケダムたちが ミニダムの カレーやさんに きが つきました。
+みんな、 それまで つないでいた てを はなして、いっせいに いつも もちあるいている カレーのための スプーン を とりだしました。
+イケダムたちには みんなで あそぶよりも カレーの ほうが だいじなんです。
+</story>
+
+<title type="en">IKEDAMs hand in hand</title>
+<story type="en">
+MINIDAM saw outside and found IKEDAMs were coming hand in hand. How cute MINIDAM thought. Cute IKEDAMs held hands with neighboring IKEDAM and one another and, and, and in a very long line side by side! Oh that&apos;s it. Once I heard young village people tried to make a long people lines side by side, so that Guinness World Book of Records list it. They wanted to leave the name of village which became weak and declined as a result of the exploded bubble economy. It was still going on and on and on...
+However, IKEDAMs released hands when they found a curry rice shop and they got their owned spoons out of pockets. There might be a long way to reach the Guinness.
+</story>
+
+<gameParameter>
+	<enemyLocator>
+		<class>ColRowEnemyLocator</class>
+		<cols>6</cols>
+		<rows>1</rows>
+	</enemyLocator>
+	<itemGenerator>
+		<cakeRatio>20</cakeRatio>
+	</itemGenerator>
+	<items>
+		<curry>3</curry>
+	</items>
+</gameParameter>
+</stage>

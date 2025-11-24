@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>自重による崩壊</title>
+<story>
+イケダムAがあらわれた！
+イケダムBがあらわれた！
+中略
+イケダムJがあらわれた！
+おや、イケダムたちのようすが、、、
+なんと、イケダムたちは集まって、キングイケダムになった！
+
+外見は変わらないんですけどね。
+10人分食べるんですのよ。
+</story>
+<title type="child">でんせつのイケダム</title>
+<story type="child">
+きょうは むらの おくふかくに すむ でんせつの イケダムが おみせにくるという うわさです。
+この イケダムは カレーが だいすきすぎて やまおくに こもって カレーを たべる しゅぎょうを していたらしいです。
+そのため ふつうの おおぐいイケダムの 5ばいの カレーが たべられる という きょういの からだを てにいれた らしいです。
+ということで ひとりで 10この カレーを たべれるという イケダムを まんぞく させて あげられるのは
+ミニダム！きみしかいない！
+</story>
+
+<title type="en">KING IKEDAM</title>
+<story type="en">
+IKEDAM A appeared!
+IKEDAM B appeared!
+(ellipsis)
+IKEDAM J appeared!
+Look at them moving...
+IKEDAMs got together and integrated into KING IKEDAM!
+The appearance is still the same, but...
+They eat what usually eaten by ten people.
+</story>
+
+<gameParameter>
+	<enemyLocator>
+		<class>MapEnemyLocator</class>
+		<class>ColRowEnemyLocator</class>
+		<cols>1</cols>
+		<rows>1</rows>
+		<hits>10</hits>
+	</enemyLocator>
+	<itemGenerator>
+		<cakeRatio>20</cakeRatio>
+	</itemGenerator>
+	<items>
+		<curry>4</curry>
+	</items>
+	<weight>
+		<ikedam>15</ikedam>
+	</weight>
+</gameParameter>
+</stage>

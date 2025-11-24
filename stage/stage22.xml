@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>村役場フィーバー！</title>
+<story>
+「今日は降りがひどいね」
+そうなのです。今日はものすごい勢いで材料が降ってくるのです。なんでも担当者が昨日の村役場のパーティで三回連続でビンゴを当ててから、なんだか変なテンションになってるそうです。
+手抜きで少ないのも考えものですが、あまり頑張られても困るものです。
+</story>
+<title type="child">むらやくばフィーバー</title>
+<story type="child">
+きょうは むらやくばで ダンスパーティー！
+みんなが そわそわ しています。
+ざいりょう ふらせるかかりの やくばの ひとも おちつかない みたい。
+さっさと きょうの ノルマを おわらせようと がんがん おちてきてます。
+
+おちてくる ざいりょうに きを とられすぎないで、
+イケダムに カレーを たべさせて あげてね！
+
+とりきれなかった ざいりょうは じめんに おちて
+めーがーでーてーふくらんでーはーながさいてー
+じゃんけんぽん！
+</story>
+
+<title type="en">Village Office Fever!</title>
+<story type="en">
+&quot;It fall cats and dogs today.&quot;
+Yes it is. The materials fall like fun today. They say the village official is in the curious tension mode because he hit bingo three times in a row at the village office party last night. Less due to corner cutting is a problem, but more as a result of curious tension is troublesome too.
+</story>
+
+<gameParameter>
+	<enemyLocator>
+		<class>ColRowEnemyLocator</class>
+		<cols>4</cols>
+		<rows>3</rows>
+	</enemyLocator>
+	<itemGenerator>
+		<occurWeight>50</occurWeight>
+		<cakeRatio>20</cakeRatio>
+	</itemGenerator>
+	<weight>
+		<item>2</item>
+	</weight>
+</gameParameter>
+</stage>

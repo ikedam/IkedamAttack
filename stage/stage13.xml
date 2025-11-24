@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>イケダム鶴翼の陣</title>
+<story>
+いつもいつもおとなしくカレーを食べて帰っているが、今日こそはそのカレー鍋を底まで舐め尽くしてやるぞ！みよ！必殺、鶴翼の陣！！
+
+よく分かりませんが、今日もミニダムはイケダムのためにカレーを作るのでした。
+</story>
+<title type="child">かくよく の じん</title>
+<story type="child">
+かくよく の じん というのは、おおきな   とりが はねを ひろげて あいてを つつみこむ すがたを まねて、 
+みんなで まわりを かこむように ひろがって あいてに ちかづいていくんだよ。
+</story>
+
+<title type="en">Crane Wing Formation</title>
+<story type="en">
+Usually we eat curry rice in the normal manner. But, today, we will eat and lap up to the bottom of the curry pot. Look! This is the deadly Crane Wing Formation!!!
+How arcane! MINIDAM cooks curry rice to IKEDAMs today as usual.
+</story>
+
+<gameParameter>
+	<enemyLocator>
+		<class>MapEnemyLocator</class>
+		<enemyMap>
+			11111
+			10001
+			10001
+		</enemyMap>
+	</enemyLocator>
+	<itemGenerator>
+		<cakeRatio>20</cakeRatio>
+	</itemGenerator>
+	<items>
+		<curry>4</curry>
+	</items>
+</gameParameter>
+</stage>

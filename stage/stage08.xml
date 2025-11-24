@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>順風満帆</title>
+<story>
+ミニダムのカレー屋さんぶりもだいぶん板についてきました。村での評判も上々で、毎日たくさんのお客さんがきてくれます。
+「あ、材料がなくなっちゃった。まあ、でも、村に降ってくる材料をつかえばいいさ」
+性格もだいぶんいい加減になってきました。
+</story>
+
+<title type="child">きょうもげんき！</title>
+<story type="child">
+ミニダムは だいぶ カレーを つくるのが うまく なりました。
+イケダムたちも まいにち きてくれます。
+「あれ？ざいりょうが なくなっちゃった。でもまーいっか。」
+だいぶ てきとうに なってきました。
+</story>
+
+<title type="en">Everything goes well</title>
+<story type="en">
+MINIDAM is becoming very well accustomed to the curry shop manager. Becoming popular in the village, many customers come in everyday.
+&quot;Ah, the materials are running out. But, you can expect to use the materials that fall from the sky.&quot; The thoughts tend to be easy going.
+</story>
+
+<gameParameter>
+	<enemyLocator>
+		<class>ColRowEnemyLocator</class>
+		<cols>5</cols>
+		<rows>2</rows>
+	</enemyLocator>
+	<itemGenerator>
+		<cakeRatio>20</cakeRatio>
+	</itemGenerator>
+	<items>
+		<curry>5</curry>
+	</items>
+	<weight>
+		<ikedam>15</ikedam>
+	</weight>
+</gameParameter>
+</stage>

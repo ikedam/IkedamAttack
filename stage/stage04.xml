@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>いろいろ足りない！</title>
+<story>
+今日はカレーをつくっていると、十分な量を仕込む前に人参とじゃがいもを切らせてしまいました。
+いい加減にせえよ、と思いますが、ゲーム性を高めるためなので仕方ありません。
+</story>
+
+<title type="child">いろいろたりない！</title>
+<story type="child">
+きのうは たまねぎが ありませんでした。
+きょうは にんじん と じゃがいも が ありません。
+こまった。こまった。
+おそらから おちてくるのを ひろわなきゃ！
+</story>
+
+<title type="en">Other lacking materials</title>
+<story type="en">
+Preparing to cook curry rice, MINIDAM noticed that carrots and potatos were out of stock. Kidding, you may think. It's because we need to increase pleasure of game-playing. No way.
+</story>
+
+<gameParameter>
+	<enemyLocator>
+		<class>ColRowEnemyLocator</class>
+		<cols>4</cols>
+		<rows>2</rows>
+	</enemyLocator>
+	<itemGenerator>
+		<onionScale>0</onionScale>
+		<carrotScale>1</carrotScale>
+		<potatoScale>1</potatoScale>
+		<beafScale>0</beafScale>
+	</itemGenerator>
+	<items>
+		<curry>2</curry>
+		<onion>99</onion>
+		<carrot>0</carrot>
+		<potato>0</potato>
+		<beaf>99</beaf>
+	</items>
+	<weight>
+		<ikedam>15</ikedam>
+	</weight>
+</gameParameter>
+</stage>

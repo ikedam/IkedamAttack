@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>閉店間際の来客</title>
+<story>
+今日もたくさんカレーを作りました。そして今日もたくさんのイケダムがカレーを食べていきました。
+そろそろ今日は店じまいかな、とミニダムが思いましたが、仕事帰りのイケダムたちがまばらにカレーを食べにきます。
+眠らない村のために、ミニダムは今日もカレーを作るのです。
+</story>
+<title type="child">よるに くる おきゃく</title>
+<story type="child">
+きょうも いちにち イケダムたちに カレーを つくりました。 おそとは もう まっくらです。
+でも、よるになっても ときどき、 おそとで はたらいていた イケダムたちが ミニダムの おみせに ひとり、 また ひとりと やってきます。
+きょうも いっぱい はたらいて おつかれの イケダムたちに カレーを たべさせてあげてね。
+</story>
+
+<title type="en">Guest at shop closing</title>
+<story type="en">
+MINIDAM made a lot of curry rice today. A lot of IKEDAMs had curry rice today.
+MINIDAM thought it might be closing time for the shop, IKEDAMs after work still came in sparsely. MINIDAM continues to cook curry rice for the village going on.
+</story>
+
+<gameParameter>
+	<enemyLocator>
+		<class>MapEnemyLocator</class>
+		<enemyMap>
+			10000
+			01010
+			00100
+			10001
+		</enemyMap>
+	</enemyLocator>
+	<itemGenerator>
+		<cakeRatio>20</cakeRatio>
+	</itemGenerator>
+	<items>
+		<curry>3</curry>
+	</items>
+</gameParameter>
+</stage>

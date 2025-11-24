@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>玉ねぎが足りない！</title>
+<story>
+「あ！大変！」
+やってしまいました。ミニダムったら、昨日玉ねぎを使い切っていたのを忘れていました。
+イケダムたちはグルメなので、カレーの四要素(玉ねぎ、にんじん、じゃがいも、肉)のどれかひとつがかけても大暴れします。ほんとうに、カレーさえなければいい人なんですが、、、
+
+でも大丈夫！
+
+この村では、どういうわけか空からカレーの材料が落ちてくるんです。ミニダムは今日はおちてくる玉ねぎをつかってカレーを作ることにしました。
+</story>
+
+<title type="child">たまねぎがたりない！</title>
+<story type="child">
+ミニダムの つくる おいしい カレーは
+おにく、にんじん、じゃがいも、たまねぎで つくります。
+どれも イケダムの だいこうぶつです。
+さーて きょうも カレーを つくろうかな
+あれれ？ たまねぎが ないみたい。
+こまったなー。
+でもだいじょうぶ！
+たまねぎは おそらから おちてくるから！
+おそらから おちてくる たまねぎを
+うまーくとってカレーをつくってね！
+</story>
+
+<title type="en">Short of Onion</title>
+<story type="en">
+Oh, god! MINIDAM exclaimed. MINIDAM noticed all of onions were used up yesterday. IKEDAMs love so much to eat curry rice that they will get mad if any of the four important materials of curry rice (onion, carrot, potato, meat) lacks. They are very gentle as far as curry rice is not concerned.
+Well. It&apos;s alright.
+Somehow those materials of curry rice fall from the sky in this village. MINIDAM decided to cook curry rice using the onions from the sky today.
+</story>
+
+<gameParameter>
+	<enemyLocator>
+		<class>ColRowEnemyLocator</class>
+		<cols>3</cols>
+		<rows>2</rows>
+	</enemyLocator>
+	<itemGenerator>
+		<occurWeight>200</occurWeight>
+		<onionScale>1</onionScale>
+		<carrotScale>0</carrotScale>
+		<potatoScale>0</potatoScale>
+		<beafScale>0</beafScale>
+	</itemGenerator>
+	<items>
+		<curry>2</curry>
+		<onion>0</onion>
+		<carrot>99</carrot>
+		<potato>99</potato>
+		<beaf>99</beaf>
+	</items>
+	<weight>
+		<ikedam>15</ikedam>
+	</weight>
+</gameParameter>
+</stage>

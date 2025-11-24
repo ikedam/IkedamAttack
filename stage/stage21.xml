@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>肉肉イケダム、再び</title>
+<story>
+以前のお肉二倍カレーは大評判でした。でも、材料費がかかるので、そうそう毎日は作れません。
+するとどこからか、肉二倍カレーのことをききつけた大食漢イケダムが肉(とカレー)食べたさに押し寄せてきました。
+なんでもインカの暦で29日らしいと言い張る大食漢イケダムに、ミニダムは再び肉二倍カレーを作るのでした。
+</story>
+<title type="child">にくにくイケダム・ふたたび</title>
+<story type="child">
+きのうの にく にばい カレーのひの うわさを きいた イケダムたちが おしよせてきました。
+きのうだけの とくべつカレー だったんだよ といったのですが
+どうも このイケダムは おおぐいイケダムたち らしく いっぱい たべたいと
+こんがん してきます。
+ちいさい おめめに なみだを うかべている イケダムたちを みて
+ミニダムは きょうも にく にばい カレーを つくるけっしんを しました。
+</story>
+
+<title type="en">Meat, meat IKEDAMs, Again</title>
+<story type="en">
+The previous double meat curry rice received great appreciation. But, the material cost double and you can&apos;t make it every day. Then, glutton IKEDAMs hearing double meat curry rice from somewhere, avalanched to the shop to eat it. Eat it! Eat it! Eat it!
+MINIDAM again made double meat curry rice to offer to glutton IKEDAMs who insisted on it is the 29th according to the Inca calendar.
+</story>
+
+<gameParameter>
+	<enemyLocator>
+		<class>MapEnemyLocator</class>
+		<class>ColRowEnemyLocator</class>
+		<cols>2</cols>
+		<rows>2</rows>
+		<hits>2</hits>
+	</enemyLocator>
+	<itemGenerator>
+		<beafScale>2</beafScale>
+		<cakeRatio>20</cakeRatio>
+	</itemGenerator>
+	<items>
+		<curry>2</curry>
+		<beaf>4</beaf>
+		<reqBeaf>2</reqBeaf>
+	</items>
+</gameParameter>
+</stage>

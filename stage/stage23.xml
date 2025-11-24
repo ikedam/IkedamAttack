@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>ぐったり村役場</title>
+<story>
+なんでも、村役場の担当者さん、ビンゴを三回当てたのはいいものの、週末になってからDVDプレーヤーとブルーレイレコーダーを一緒にもっていてもしかたない、ということに気づいたようです。あと、自転車は足が届かなかったとか。
+今日は心なし落ちてくる材料に力がありません。あと、パラパラきているのは雨ではなくて涙なのかもしれません。
+</story>
+<title type="child">ぐったりむらやくば</title>
+<story type="child">
+きのうの ダンスパーティーは もりあがりました。
+まさか あの イケダムは ジルバを おどれる なんて！
+まさか あの イケダムが ルンバを おどれる なんて！
+まさか あの イケダムが ぼんおどれる なんて！
+
+ということで みんな つかれきっているので うごきが おそいです。
+ミニダムは ケーキを たべたので げんきです。
+</story>
+
+<title type="en">Worn-out Village Office</title>
+<story type="en">
+It is said. The village official in the week-end noticed it useless to have a DVD player and a Blue-ray recorder jointly even though he won three times in row in the bingo game. He is said that his feet were short of bicycle pedals. Today, it seems that the materials falling from the sky is lack of power. And, it might be tears rather than rain drops that fall sparsely.
+</story>
+
+<gameParameter>
+	<enemyLocator>
+		<class>ColRowEnemyLocator</class>
+		<cols>2</cols>
+		<rows>2</rows>
+	</enemyLocator>
+	<itemGenerator>
+		<occurWeight>100</occurWeight>
+		<cakeRatio>0</cakeRatio>
+	</itemGenerator>
+	<weight>
+		<item>10</item>
+		<ikedam>15</ikedam>
+	</weight>
+</gameParameter>
+</stage>

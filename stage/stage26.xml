@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>なのめなり</title>
+<story>
+もっと多くの人にカレーを食べてもらいたい、、、そう考えたミニダムは、カレーをより早く提供するにはどうすればいいかを考えました。
+それには、もっと素早く、もっと的確にカレーを投げれるようにならなくてはならない、そう思ったミニダムは、早速昨日から店を閉めたあとにカレーなげの素振り1000本を始めました。
+
+そして、今日。
+
+腕の筋をいためてカレーがまっすぐ投げられないのでした。
+</story>
+<title type="child">なのめなり</title>
+<story type="child">
+シュッ！シュッ！
+イケダムたちが さっとうしてくる にんきの おみせに なったので ミニダムは しゅぎょうに よねんが ありません。
+もっとすばやく！
+もっとかくじつに！
+カレーをなげるために まいにち すぶりの れんしゅうです。
+あ！いたい！
+どうも むりな れんしゅうを かさねすぎた らしくて
+うでを いためて しまいました。
+なので きょうは どうしても まっすぐに なげられません。
+ななめに しか なげられないけど がんばって！
+</story>
+
+<title type="en">The other way around</title>
+<story type="en">
+Let more and more people eat curry rice. MINIDAM started thinking how it can be served. MINIDAM came up with throwing curry rice more quickly and more precisely. MINIDAM, then, started to practice fake throw of curry rice for a thousand times a day after closing the shop.
+And, today, MINIDAM can&apos;t throw straightly because of arm muscle failure.
+</story>
+
+<gameParameter>
+	<enemyLocator>
+		<class>ColRowEnemyLocator</class>
+		<cols>3</cols>
+		<rows>2</rows>
+	</enemyLocator>
+	<itemGenerator>
+		<cakeRatio>20</cakeRatio>
+	</itemGenerator>
+	<items>
+		<curry>2</curry>
+	</items>
+	<curry>
+		<slide>5</slide>
+	</curry>
+</gameParameter>
+</stage>

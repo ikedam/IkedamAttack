@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>しましまイケダム</title>
+<story>
+今度のイケダムたちは女子高生です。外見からはさっぱり区別がつきませんが。
+花の女子高生なので、友達同士でよりそって仲良くやってきます。
+でも裏では仲良しグループ間での熾烈な派閥争いがあるので、言葉にできない距離が空いています。
+</story>
+<title type="child">しましまイケダム</title>
+<story type="child">
+きょうも イケダムたちが カレーを たべに やってきました。
+
+でも、きょうの イケダムたちは、 ふたつの グループに わかれています。
+いっぽうの グループは カレーを ふくじんづけと いっしょに たべるのが すきです。
+もういっぽうの イケダムたちは カレーを らっきょと いっしょに たべるのが すきです。
+
+そんなわけで、イケダムたちは ふくじんづけと らっきょの どっちが すきかで
+けんかしているので、おたがい はなれて おみせに やってきます。
+
+ちなみに、ミニダムの おみせでは
+ふくじんづけも らっきょも だしてません。
+</story>
+<title type="en">Striped IKEDAMs</title>
+<story type="en">
+This time IKEDAMs are high school girls. It is very difficult to identify them with high shool girls from the appearance. They are coming over in a friends group because they are real high school girls. But, there are somewhat un-nuanced spaces between each friend group as each group struggling fiercely for the hegemony.
+</story>
+<gameParameter>
+	<enemyLocator>
+		<class>MapEnemyLocator</class>
+		<enemyMap>
+			11111
+			00000
+			11111
+		</enemyMap>
+	</enemyLocator>
+	<itemGenerator>
+		<cakeRatio>20</cakeRatio>
+	</itemGenerator>
+	<items>
+		<curry>4</curry>
+	</items>
+</gameParameter>
+</stage>

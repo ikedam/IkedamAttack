@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>ザ・スナイバー</title>
+<story>
+今日は年に一度の村祭りなので、材料が降ってきません。
+カレーはお客さんの数ちょうどの分しかありません。
+無駄なくカレーをだしてね。
+</story>
+
+<title type="child">スナイパー</title>
+<story type="child">
+♪きょーうは めーでたい むーらまつりー♪
+ということで やくばのひとは じゅんびに おおわらわです。
+ということで そらからは なにも ふってこない ひに なります。
+おみせにくる イケダムと おなじ かずの カレーしか つくってないので ムダなく なげてね。
+</story>
+
+<title type="en">The sniper</title>
+<story type="en">
+It is an annual village festival today and the materials don&apos;t fall from the sky.
+The number of curry rice is just limited to the number of the customers.
+So, you need to serve curry rice without waste.
+</story>
+
+<gameParameter>
+	<enemyLocator>
+		<class>ColRowEnemyLocator</class>
+		<cols>4</cols>
+		<rows>2</rows>
+	</enemyLocator>
+	<itemGenerator>
+		<class>NoItemGenerator</class>
+	</itemGenerator>
+	<items>
+		<curry>8</curry>
+	</items>
+	<weight>
+		<ikedam>30</ikedam>
+	</weight>
+</gameParameter>
+</stage>

@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+
+<title>タイトル(大人向け)</title>
+<story>
+ストーリー(大人向け)
+</story>
+
+<title type="child">タイトル(子供向け)</title>
+<story type="child">
+ストーリー(子供向け)
+</story>
+
+<title type="en">Title(english)</title>
+<story type="en">
+Story(english)
+</story>
+
+<gameParameter>
+	<enemyLocator>
+		<!--
+			敵の配置の指定
+			class: 使用可能なクラス
+				ColRowEnemyLocator
+					横、縦の数を指定
+				MapEnemyLocator
+					1, 0でイケダムの配置を指定する
+			共通
+				baseX
+				baseY
+					左上のイケダムの位置。省略可。デフォルト0, 0
+					Xは0〜54
+					Yは0〜10
+				showSpan	消えるまでの歩数
+				hideSpan	消えてからの歩数
+			ColRowEnemyLocatorで指定可能なパラメータ
+				cols	横の数
+				rows	縦の数
+				hits	倒すのに必要なカレーの数。省略可能。デフォルト1。
+			MapEnemyLocator
+				map
+					イケダムのいない場所を0
+					いる場所を1で指定する。
+					1の代わりに倒すのに必要なカレーの数でも指定可能。
+					10以上はa〜
+		-->
+		<class>ColRowEnemyLocator</class>
+		<cols>1</cols>
+		<rows>1</rows>
+		<baseX>0</baseX>
+		<baseY>0</baseY>
+		<showSpan>5</showSpan>
+		<hideSpan>2</hideSpan>
+		<!--
+		<class>MapEnemyLocator</class>
+		<enemyMap>
+			2222
+			0000
+			1111
+		</enemyMap>
+		<baseX>0</baseX>
+		<baseY>0</baseY>
+		<showSpan>5</showSpan>
+		<hideSpan>2</hideSpan>
+		-->
+	</enemyLocator>
+	<itemGenerator>
+		<!--
+			アイテムの発生頻度の設定
+			class:
+				NoItemGenerator
+					アイテムが一切発生しない
+				BaseItemGenerator
+					デフォルト
+					発生しない時間が経過するにつれて発生率があがる(いつかかならず発生する)。
+					数が少ないアイテムほど落ちやすい
+				RandomItemGenerator
+					発生率はずっと一定(ずっと発生しない場合もある)
+					どのアイテムが発生するかは完全ランダム
+			BaseItemGenerator
+				occurWeight
+					発生間隔のパラメータ。省略可。デフォルト100。
+					多いほど発生しづらい。少ないほど発生しやすい。
+				maxItem
+					アイテムの最大数。
+					maxItem - 実際に持っている数
+					の比率でアイテムが落ちてくる。
+					(つまり持ってないアイテムの方が落ちてきやすい)
+					この数以上持っている場合はそのアイテムは落ちてこない。
+					省略可。デフォルト4。
+				onionScale
+				carrotScale
+				potatoScale
+				beafScale
+					おのおのの発生倍率。
+					省略可。デフォルト1。
+					0だと発生しない。
+				cakeRatio
+					ケーキが落ちてくる割合。
+					1 / cakeRatio の割合で落ちてくる。
+					0だと落ちてこない。
+					1だとすべてケーキになる。
+			RandomItemGenerator
+				occurWeight
+					def.100
+				cakeRatio
+					def.0
+		-->
+		<!--
+		<class>NoItemGenerator</class>
+		-->
+		<class>BaseItemGenerator</class>
+		<occurWeight>200</occurWeight>
+		<onionScale>1</onionScale>
+		<carrotScale>0</carrotScale>
+		<potatoScale>0</potatoScale>
+		<beafScale>0</beafScale>
+		<!--
+		<class>RandomItemGenerator</class>
+		<occurWeight>200</occurWeight>
+		<cakeRatio>20</cakeRatio>
+		-->
+	</itemGenerator>
+	<items>
+		<!--
+			curry
+			onion
+			carrot
+			potato
+			beaf
+				アイテムの初期値
+				def.0
+			reqOnion
+			reqCarrot
+			reqPotato
+			reqBeaf
+				必要なアイテムの数
+				def.1
+			convertTime
+				カレーになるのにかかる時間(秒数)
+				def.0.5
+		-->
+		<curry>2</curry>
+		<onion>0</onion>
+		<carrot>99</carrot>
+		<potato>99</potato>
+		<beaf>99</beaf>
+		<reqOnion>1</reqOnion>
+		<reqCarrot>2</reqCarrot>
+		<reqPotato>2</reqPotato>
+		<reqBeaf>2</reqBeaf>
+		<convertTime>7</convertTime>
+	</items>
+	<weight>
+		<!--
+			各キャラクタの動作フレーム。
+			多いほど動きが遅くなる。
+			minidam
+				def.5
+			ikedam
+				def.5
+			curry
+				def.3
+			item
+				def.3
+		-->
+		<minidam>5</minidam>
+		<ikedam>30</ikedam>
+		<curry>3</curry>
+		<item>3</item>
+	</weight>
+	<curry>
+		<!--
+			slide
+				横に飛ぶ距離
+				def. 0
+		-->
+		<slide>5</slide>
+	</curry>
+</gameParameter>
+</stage>

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>お肉屋さんとけんか</title>
+<story>
+ミニダムは今日は不機嫌です。
+
+というのも、さっきお肉を仕入れにいったときに、お肉屋さんと生クリームとカスタードはどっちが美味しいかでけんかになったのです。もちろん、ミニダムは生クリーム派です。
+それでけんかのどさくさでお肉を買えなかったので、村役場にいって、きょうはお肉を降らせてくれるよう担当者にお願いにいきました。すると、なんとその担当者もカスタード派で、またけんかになってしまいました。あの感じだと、きっと意地悪して、あまり肉を降らせてくれないに違いありません。
+
+ダブルシューは画期的な発明だな、とミニダムは思いました。
+</story>
+
+<title type="child">おにくやさんと けんか！</title>
+<story type="child">
+ミニダムは ケーキが だいすきです。
+とくに なまクリームが だいすき！
+
+なまクリームって おいしいよねー。
+いちばん だよねー。
+と おにくやさんに はなしたところ
+カスタードが だいすき だった おにくやさんと けんかに なりました！
+
+なまクリームがいちばん！
+カスタードがいちばん！
+なまクリームだもん！
+カスタードだもん！
+どちらも ゆずりません。
+
+プリプリしながら ミニダムは おにくやさんを でました。
+おにくが かえませんでした。
+これでは きょうの カレーが つくれない！
+
+むらやくば まで てくてくてく。
+やくばのひとに おねがいです。
+きょうは おにくを ふやして ほしいんです。
+なまクリームが いちばんなのに
+カスタードの ほうが おいしい という おにくやさんと けんか したんです。
+なまクリームが いちばん なのに！
+カスタードより なまクリーム だよね！
+
+ミニダムは やくばのひとに うったえました。
+あれれ？やくばのひとが おこりはじめました。
+カスタードだって おいしいよ！
+
+やくばのひとも カスタードが だいすきだった みたいです。
+
+これじゃあ あんまり ふやしてくれないかも。
+ミニダムは こまってしまいました。
+</story>
+<title type="en">Moody MINIDAM</title>
+<story type="en">
+MINIDAM went to butcher shop to buy meat. There was a dispute between MINIDAM and the butcher which is delicious fresh cream or custard cream. Of course, MINIDAM is for fresh cream. Unable to buy meat because of dispute, MINIDAM went to the village office to ask the official to let meat fall from the sky. The official was also for custard cream and again the dispute happened. He seemed to be mean enough that he must not let much meat fall from the sky.
+MINIDAM got to know a double cream puff is a great invention.
+</story>
+<gameParameter>
+	<enemyLocator>
+		<class>ColRowEnemyLocator</class>
+		<cols>4</cols>
+		<rows>2</rows>
+	</enemyLocator>
+	<itemGenerator>
+		<occurWeight>800</occurWeight>
+		<onionScale>0</onionScale>
+		<carrotScale>0</carrotScale>
+		<potatoScale>0</potatoScale>
+		<beafScale>1</beafScale>
+	</itemGenerator>
+	<items>
+		<curry>2</curry>
+		<onion>50</onion>
+		<carrot>50</carrot>
+		<potato>50</potato>
+		<beaf>0</beaf>
+	</items>
+	<weight>
+		<ikedam>15</ikedam>
+	</weight>
+</gameParameter>
+</stage>

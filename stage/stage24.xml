@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>ところにより大食漢</title>
+<story>
+ミニダムのカレーを我がものにせんとする悪のブラックイケダム団は、普通のイケダムたちに紛れて大食漢イケダムたちを送り込んできました。
+大食漢イケダムと普通のイケダムは外見がほとんど変わらないので、一見するとどれが大食漢なのか分かりません！世の中にはそれを専門にしている大食漢鑑定士がいるくらいなのです。
+ミニダム最大のピンチ！
+
+ちなみに、一番上にいるイケダムたちが大食漢イケダムですので。
+</story>
+<title type="child">ところによりおおぐいさん</title>
+<story type="child">
+またまた おおぐいイケダムの とうじょうです。
+こんどは ふつうのイケダムたちに まざってきたようです。
+みために ちがいは ないので くべつが つきにくいです。
+でも だいじょうぶ！
+あしが おそいので いちばん うしろにいる イケダムが
+みんな おおぐいです！
+</story>
+
+<title type="en">Glutton by somewhere</title>
+<story type="en">
+The evil Black IKEDAMs sent glutton IKEDAMs among the normal IKEDAMs to get hold of MINIDAM curry rice. The appearance of glutton IKEDAMs and normal IKEDAMs are almost the same, you can&apos;t tell which at a glance. It is so difficult to distinguish them that there are so-called Glutton Experts who specialize in this. MINIDAM is in the deadly situation.
+Needless to say, those in the uppermost position are glutton IKEDAMs.
+</story>
+
+<gameParameter>
+	<enemyLocator>
+		<class>MapEnemyLocator</class>
+		<enemyMap>
+			2222
+			1111
+			1111
+		</enemyMap>
+	</enemyLocator>
+	<itemGenerator>
+		<occurWeight>80</occurWeight>
+		<cakeRatio>20</cakeRatio>
+	</itemGenerator>
+	<items>
+		<curry>4</curry>
+	</items>
+</gameParameter>
+</stage>

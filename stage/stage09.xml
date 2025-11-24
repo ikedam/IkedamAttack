@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>はらぺこイケダム</title>
+<story>
+今日のお客さんは高校生男児のイケダムたちです。よくよくみると顔がちょっと若々しいです。プラシーボ効果というやつです。
+高校生男児なので当然午前中に早弁をしてしまい、代わりにお昼ごはんを食べれずに夕方まで勉強していました。
+そんなわけで今日のイケダムたちははらぺこです。ものすごい勢いでお店に向かってきます。
+
+いけ、ミニダム！地球の平和をまもるんだ！
+</story>
+<title type="child">はらぺこイケダム</title>
+<story type="child">
+おなかが すいたよ。
+とっても おなかが すいたよ。
+みんなで うたいながら イケダムたちが やってきます。
+たべざかりの イケダムたちです。
+おなかが げんかいまで すいている イケダムたち なので とても はやく せまってきそうです。
+きをつけて！
+</story>
+
+<title type="en">Hungry IKEDAMs</title>
+<story type="en">
+Today&apos;s customers are high school boy IKEDAMs. The faces look a little young.
+Is it what you call placebo effect?
+They are high school boys and naturally ate box lunches early before noon. Then, they kept on studying until evening without normal lunches. Thus, young IKEDAMs are pretty hungry and rush to the shop like buffaloes.
+Go, MINIDAM! Protect the peaceful world!
+</story>
+
+<gameParameter>
+	<enemyLocator>
+		<class>ColRowEnemyLocator</class>
+		<cols>5</cols>
+		<rows>2</rows>
+	</enemyLocator>
+	<itemGenerator>
+		<cakeRatio>20</cakeRatio>
+	</itemGenerator>
+	<items>
+		<curry>5</curry>
+	</items>
+	<weight>
+		<ikedam>3</ikedam>
+	</weight>
+</gameParameter>
+</stage>

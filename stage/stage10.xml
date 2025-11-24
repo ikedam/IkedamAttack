@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<stage>
+<title>風邪をひいちゃった</title>
+<story>
+みなさまお元気ですか？
+ミニダムは風邪をひいてしまいました。
+おそらく連日、夜遅くまでゲームしていたのがたたったのでしょう。もしかしたらケーキばかり食べてあまり晩御飯を食べてなかったせいかも。いや、お風呂上がりに体を拭かずにテレビを見ていたせいかも知れません。
+なんにせよ、風邪をひいてしまったのです。
+でも、毎日ミニダムのカレーを楽しみにしているイケダムたちのことを考えると、お店をお休みにするわけにはいきません！
+ミニダムは重い体を引きずってお店を開くのです。
+</story>
+<title type="child">コンコンくしゅん。</title>
+<story type="child">
+きのう ケーキを たべながら よる おそくまで ゲームしていたから かしら？
+それとも おふろにはいったあとに ちゃんと からだを ふかなかったから かしら？
+それとも それとも ちゃんと おふとんを かけずに ねたから かしら？
+ミニダムは かぜを ひいてしまった みたいです。
+コンコンコン。せきも でるようです。
+でも イケダムたちは きょうも カレーを たのしみに しているはずです。
+
+ミニダムは おもいからだを もちあげながら きょうも カレーやさんを はじめました。
+</story>
+
+<title type="en">Catch cold?</title>
+<story type="en">
+How are you doing, everyone? MINIDAM caught cold. Perhaps, it&apos;s because MINIDAM was absorbed in playing games late at every night. Or, it&apos;s because MINIDAM ate up a lot of cakes instead of normal suppers. It might be because MINIDAM kept watching TV without wiping enough body after bathing. Anyway, MINIDAM caught cold.
+However, MINIDAM cannot put the shop off if you think of the IKEDAMs expecting the MINIDAM curry rice every day. MINIDAM managed heavy and groggy body to open the shop.
+</story>
+
+<gameParameter>
+	<enemyLocator>
+		<class>ColRowEnemyLocator</class>
+		<cols>5</cols>
+		<rows>2</rows>
+	</enemyLocator>
+	<itemGenerator>
+		<cakeRatio>20</cakeRatio>
+	</itemGenerator>
+	<items>
+		<curry>5</curry>
+	</items>
+	<weight>
+		<minidam>10</minidam>
+	</weight>
+</gameParameter>
+</stage>
